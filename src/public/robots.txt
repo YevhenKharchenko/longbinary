@@ -3,4 +3,4 @@ Disallow: /admin/
 Disallow: /private/
 Allow: /
 
-Sitemap: https://quietpacket.online/sitemap.xml
+Sitemap: https://longbinary.online/sitemap.xml

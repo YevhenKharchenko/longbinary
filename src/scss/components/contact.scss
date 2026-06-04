@@ -1,4 +1,5 @@
 .contact-section {
+  background: #e1eef9;
 }
 
 .contact-section-wrapper {
@@ -7,8 +8,7 @@
 }
 
 .contact-bg-wrapper {
-  padding-top: 64px;
-  padding-bottom: 80px;
+  padding-top: 80px;
   max-width: 375px;
   margin-left: auto;
   margin-right: auto;
@@ -24,6 +24,16 @@
 }
 
 .contact-content-wrapper {
+  padding: 0 16px;
+
+  @include media(desktop) {
+    padding: 0 120px;
+  }
+}
+
+.contact-subtitle {
+  margin-bottom: 32px;
+
   @include media(desktop) {
   }
 }
@@ -34,11 +44,11 @@
 }
 
 .contact-email-link {
-  font-family: 'Manjari', sans-serif;
-  font-weight: 400;
-  font-size: 16px;
+  font-family: 'Funnel Sans', sans-serif;
+  font-weight: 300;
+  font-size: 24px;
   line-height: 1.5;
-  color: #2a2c36;
+  color: #232323;
   display: flex;
   align-items: center;
   justify-content: center;
@@ -49,7 +59,16 @@
 }
 
 .email-icon {
-  min-width: 24px;
+  min-width: 32px;
+
+  @include media(desktop) {
+  }
+}
+
+.contact-bg-img {
+  margin-left: auto;
+  margin-right: auto;
+  margin-top: 64px;
 
   @include media(desktop) {
   }

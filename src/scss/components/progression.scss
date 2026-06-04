@@ -1,85 +1,85 @@
 .progression-section {
+  background: #e1eef9;
+
   @include media(desktop) {
   }
 }
 
 .progression-bg-wrapper {
-  padding-top: 64px;
-  padding-bottom: 80px;
-  max-width: 375px;
-  margin-left: auto;
-  margin-right: auto;
+  padding-top: 80px;
 
   @include media(desktop) {
-    max-width: 1440px;
   }
 }
 
 .progression-container {
+  padding: 0;
+
+  @include media(desktop) {
+  }
+}
+
+.progression-subtitle {
   @include media(desktop) {
   }
 }
 
 .progression-content-wrapper {
-  @include media(desktop) {
-  }
-}
-
-.progression-list {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 8px;
-
-  @include media(desktop) {
-    flex-direction: row;
-    justify-content: center;
-    align-items: stretch;
-    gap: 37px;
-  }
-}
-
-.progression-slide {
-  box-shadow: inset 0 0 14px 1px rgba(42, 44, 54, 0.5);
-  background: #39888e;
-  border-radius: 16px;
-  padding: 12px;
+  padding: 0 16px;
   display: flex;
   flex-direction: column;
   align-items: center;
-  gap: 16px;
-  width: 100%;
-  max-width: 166px;
 
   @include media(desktop) {
-    padding: 32px 24px;
-    max-width: 250px;
+    padding: 0 120px;
+    flex-direction: row;
+    justify-content: center;
+    gap: 32px;
+  }
+}
+
+.progression-top-text {
+  font-family: 'Funnel Sans', sans-serif;
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 1.5;
+  text-align: center;
+  color: #232323;
+
+  @include media(desktop) {
+    max-width: 323px;
+    order: 1;
+  }
+}
+
+.progression-bottom-text {
+  font-family: 'Funnel Sans', sans-serif;
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 1.5;
+  text-align: center;
+  color: #232323;
+
+  @include media(desktop) {
+    max-width: 323px;
+    order: 3;
   }
 }
 
 .progression-img {
+  margin-bottom: 32px;
+
   @include media(desktop) {
+    min-width: 160px;
+    margin: 0;
+    order: 2;
   }
 }
 
-.progression-item-title {
-  font-family: 'Manjari', sans-serif;
-  font-weight: 700;
-  font-size: 16px;
-  line-height: 1.5;
-  text-align: center;
-  color: #e7f3f5;
-
-  @include media(desktop) {
-  }
-}
-
-.progression-item-text {
-  font-family: 'Manjari', sans-serif;
-  font-weight: 400;
-  font-size: 12px;
-  line-height: 1.5;
-  text-align: center;
-  color: #e7f3f5;
+.progression-bg-img {
+  margin-left: auto;
+  margin-right: auto;
+  margin-top: 64px;
 
   @include media(desktop) {
   }

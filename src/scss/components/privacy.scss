@@ -1,5 +1,5 @@
 .policy-section {
-  background: #e7f3f5;
+  background: #f5f5f5;
   padding-top: 104px;
   padding-bottom: 40px;
 
@@ -9,34 +9,31 @@
   }
 }
 
-.policy-main-title {
-  @include media(desktop) {
-  }
-}
-
 .policy-section h1 {
-  font-family: 'Cantora One', sans-serif;
+  text-shadow: 1px 1px 2px rgba(75, 75, 75, 0.4);
+  font-family: 'Braah One', sans-serif;
   font-weight: 400;
   font-size: 32px;
-  line-height: 1;
+  line-height: 1.5;
   text-transform: uppercase;
   text-align: center;
-  color: #575966;
-  margin-bottom: 40px;
+  color: #1e7ccd;
+  margin-bottom: 64px;
 
   @include media(desktop) {
     font-size: 48px;
-    margin-bottom: 48px;
+    line-height: 1;
+    margin-bottom: 80px;
   }
 }
 
 .policy-section h2 {
-  font-family: 'Manjari', sans-serif;
-  font-weight: 400;
+  font-family: 'Funnel Sans', sans-serif;
+  font-weight: 300;
   font-size: 20px;
   line-height: 1.5;
   text-transform: uppercase;
-  color: #575966;
+  color: #624d44;
   margin-bottom: 16px;
 
   @include media(desktop) {
@@ -44,12 +41,25 @@
 }
 
 .policy-section h3 {
-  font-family: 'Manjari', sans-serif;
-  font-weight: 400;
+  font-family: 'Funnel Sans', sans-serif;
+  font-weight: 300;
   font-size: 20px;
   line-height: 1.5;
   text-transform: uppercase;
-  color: #575966;
+  color: #624d44;
+  margin-bottom: 16px;
+
+  @include media(desktop) {
+  }
+}
+
+.policy-section h4 {
+  font-family: 'Funnel Sans', sans-serif;
+  font-weight: 300;
+  font-size: 20px;
+  line-height: 1.5;
+  text-transform: uppercase;
+  color: #624d44;
   margin-bottom: 16px;
 
   @include media(desktop) {
@@ -57,11 +67,11 @@
 }
 
 .policy-section p {
-  font-family: 'Manjari', sans-serif;
-  font-weight: 400;
+  font-family: 'Funnel Sans', sans-serif;
+  font-weight: 300;
   font-size: 14px;
   line-height: 1.5;
-  color: #2a2c36;
+  color: #232323;
   margin-bottom: 16px;
 
   @include media(desktop) {
@@ -69,33 +79,12 @@
 }
 
 .policy-section li {
-  font-family: 'Manjari', sans-serif;
-  font-weight: 400;
+  font-family: 'Funnel Sans', sans-serif;
+  font-weight: 300;
   font-size: 14px;
   line-height: 1.5;
-  color: #2a2c36;
+  color: #232323;
   margin-bottom: 16px;
-
-  @include media(desktop) {
-  }
-}
-
-.policy-list {
-  list-style-type: disc;
-  padding-left: 20px;
-}
-
-.policy-item {
-  font-family: 'Manjari', sans-serif;
-  font-weight: 400;
-  font-size: 14px;
-  line-height: 1.5;
-  color: #2a2c36;
-  margin-bottom: 8px;
-
-  &:last-child {
-    margin-bottom: 16px;
-  }
 
   @include media(desktop) {
   }
@@ -110,9 +99,6 @@
 }
 
 .policy-section span {
-  text-decoration: underline;
-  text-decoration-skip-ink: none;
-
   @include media(desktop) {
   }
 }

@@ -1,8 +1,9 @@
 .gameplay-section {
+  background: #e1eef9;
 }
 
 .gameplay-bg-wrapper {
-  padding-top: 64px;
+  padding-top: 80px;
   padding-bottom: 80px;
   max-width: 375px;
   margin-left: auto;
@@ -24,42 +25,44 @@
   }
 }
 
-.gameplay-swiper-container {
-  max-width: 270px;
-  margin-left: auto;
-  margin-right: auto;
+.gameplay-subtitle {
+  margin-bottom: 64px;
 
   @include media(desktop) {
-    max-width: 1440px;
   }
 }
 
-.gameplay-swiper-container.show {
-  visibility: visible;
-}
+.gameplay-list {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 32px;
 
-.gameplay-swiper-wrapper {
   @include media(desktop) {
-    display: flex;
-    justify-content: center;
-    gap: 32px;
   }
 }
 
 .gameplay-slide {
-  box-shadow: inset 0 0 14px 1px rgba(42, 44, 54, 0.5);
-  background: #39888e;
-  border-radius: 16px;
-  padding: 16px 24px;
-  display: flex !important;
+  box-shadow: 0 4px 4px 0 rgba(75, 75, 75, 0.2);
+  background: #f5f5f5;
+  border-radius: 12px;
+  padding: 16px 15px;
+  display: flex;
   flex-direction: column;
   align-items: center;
   gap: 16px;
-  max-width: 270px;
 
   @include media(desktop) {
-    padding: 16px;
-    max-width: 210px;
+    padding: 16px 32px;
+    flex-direction: row;
+    justify-content: space-between;
+    gap: 32px;
+    width: 100%;
+    max-width: 996px;
+
+    &:nth-child(even) {
+      flex-direction: row-reverse;
+    }
   }
 }
 
@@ -68,26 +71,38 @@
   }
 }
 
+.gameplay-item-text-wrapper {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+
+  @include media(desktop) {
+    width: 100%;
+    max-width: 460px;
+  }
+}
+
 .gameplay-item-title {
-  font-family: 'Manjari', sans-serif;
-  font-weight: 700;
-  font-size: 16px;
+  font-family: 'Funnel Sans', sans-serif;
+  font-weight: 400;
+  font-size: 24px;
   line-height: 1.5;
   text-align: center;
-  color: #e7f3f5;
+  color: #624d44;
 
   @include media(desktop) {
   }
 }
 
 .gameplay-item-text {
-  font-family: 'Manjari', sans-serif;
-  font-weight: 400;
-  font-size: 12px;
+  font-family: 'Funnel Sans', sans-serif;
+  font-weight: 300;
+  font-size: 16px;
   line-height: 1.5;
   text-align: center;
-  color: #e7f3f5;
-  max-width: 160px;
+  color: #232323;
+  max-width: 253px;
 
   @include media(desktop) {
     max-width: max-content;
