@@ -1,0 +1,98 @@
+:root {
+  font-family: 'Funnel Sans', sans-serif;
+  color: $_main_color;
+  background: $_main_bg_color;
+
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  -webkit-text-size-adjust: 100%;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+.visually-hidden {
+  position: absolute;
+  white-space: nowrap;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  border: 0;
+  padding: 0;
+  clip: rect(0 0 0 0);
+  clip-path: inset(50%);
+  margin: -1px;
+}
+
+.container {
+  width: 100%;
+  max-width: 375px;
+  padding-right: 16px;
+  padding-left: 16px;
+  margin-left: auto;
+  margin-right: auto;
+
+  @include media(desktop) {
+    max-width: 1440px;
+    padding-right: 120px;
+    padding-left: 120px;
+  }
+}
+
+.section {
+  scroll-margin-top: 40px;
+
+  @include media(desktop) {
+    scroll-margin-top: 50px;
+  }
+}
+
+.section-title-wrapper {
+  padding-top: 96px;
+  padding-bottom: 16px;
+  border-bottom: 1px solid #1e7ccd;
+
+  @include media(desktop) {
+  }
+}
+
+.section-title-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 16px;
+
+  @include media(desktop) {
+  }
+}
+
+.section-title {
+  font-family: 'Funnel Sans', sans-serif;
+  font-weight: 300;
+  font-size: 16px;
+  text-transform: uppercase;
+  text-align: center;
+  color: #624d44;
+
+  @include media(desktop) {
+  }
+}
+
+.section-subtitle {
+  text-shadow: 1px 1px 2px 0 rgba(75, 75, 75, 0.4);
+  font-family: 'Braah One', sans-serif;
+  font-weight: 400;
+  font-size: 28px;
+  line-height: 1.5;
+  text-transform: uppercase;
+  text-align: center;
+  color: #1e7ccd;
+  margin-bottom: 48px;
+
+  @include media(desktop) {
+    font-size: 40px;
+  }
+}
